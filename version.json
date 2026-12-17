@@ -1,5 +1,5 @@
 {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "url": "https://github.com/datvooo/revittech-updates/releases/latest",
-  "notes": "Ban 1.13.0: nut MEP Tools (panel Elec / Mech) - mot cua so gom lenh MEP: noi co / tee, chia ong, copy song song, dat cao do theo Level, rai gia do, ra soat nhanh, va cham voi link, khoi luong, danh Mark. Align them Auto, Chia deu ngang / doc va Align Settings (Gap, Leader 90 thu nghiem). Sheet Finder giu tick Xong khi gui lai PDF, Export PDF mac dinh Microsoft Print to PDF, Publish 3D kem ket qua MEP Check. Sua chu bi cat khi Windows de 125%. Co 2 file cai: ban thuong (can admin) va ban -User (khong can admin). Dong Revit truoc khi cai."
+  "notes": "Ban 1.13.1: Align - Leader 90 ra vai thang (dat theo tam chu cua tag); lay nhan dau tien lam chuan (chon truoc 1 nhan roi bam nut, nhan do dung yen; khong chon thi lay nhan tren cung / trai nhat) thay vi nhan xa nhat. Table Generator them loai Schedule: bang Excel thanh schedule that, ti le % gian chu / cot / hang, hang tu gian theo chu. Co 2 file cai: ban thuong (can admin) va ban -User (khong can admin). Dong Revit truoc khi cai."
 }
