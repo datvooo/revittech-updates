@@ -1,5 +1,5 @@
 {
-  "version": "1.14.0",
+  "version": "1.14.1",
   "url": "https://github.com/datvooo/revittech-updates/releases/latest",
-  "notes": "Ban 1.14.0: Transfer Sheets moi chi co tren Revit 2025; cac ban 2024, 2026, 2027 khong thay doi. Tren 2025: chep sheet kem mat bang, mat cat, 3D cung tag, dim, view template, filter va doi tuong model; xem truoc, thanh tien do co Cancel, bang ket qua. Nen Synchronize / Reload Latest truoc, load link trong file dich, va thu tren ban detach truoc. Co 2 file cai: ban thuong (can admin) va ban -User (khong can admin). Dong Revit truoc khi cai."
+  "notes": "Ban 1.14.1: sua loi bo cai 1.13.0, 1.13.1 va 1.14.0 thieu thu vien AI/MCP (may cai moi khong chay duoc AI Assistant / Claude Desktop). Cai de len ban cu, dung loai bo cai da cai truoc do, giu tick muc MCP, cai xong mo lai Claude Desktop. Cac cong cu khac khong doi; Transfer Sheets moi van chi co tren Revit 2025. Co 2 file cai: ban thuong (can admin) va ban -User (khong can admin). Dong Revit truoc khi cai."
 }
