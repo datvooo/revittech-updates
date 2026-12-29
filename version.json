@@ -1,5 +1,5 @@
 {
-  "version": "1.14.3",
+  "version": "1.14.4",
   "url": "https://github.com/datvooo/revittech-updates/releases/latest",
-  "notes": "Ban 1.14.3 (chi Revit 2025 doi): Transfer Sheets tu chon san dung bo thiet bi va sheet can chep, hoi lai khi quen tick Model elements, canh bao khi chon nham model dich hoac link lech cho. Cac cong cu khac va Revit 2024 / 2026 / 2027 khong doi. Co 2 file cai: ban thuong (can admin) va ban -User (khong can admin), dung dung loai da cai truoc do. Dong Revit truoc khi cai."
+  "notes": "Ban 1.14.4 (chi Revit 2025 doi): Transfer Sheets chep dung cho ca khi model dich dat nha o toa do khac file nguon (tu doi theo link kien truc). Cac cong cu khac va Revit 2024 / 2026 / 2027 khong doi. Co 2 file cai: ban thuong (can admin) va ban -User (khong can admin), dung dung loai da cai truoc do. Dong Revit truoc khi cai."
 }
